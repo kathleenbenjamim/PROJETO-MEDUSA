@@ -35,9 +35,7 @@ projeto-medusa/
 │   ├── users.txt
 │   └── pass.txt
 │
-├── images/
-│   ├── kali-linux.png
-│   ├── criacao-wordlists.png
+├── imagens/
 │   ├── teste-web.png
 │   ├── teste-ftp.png
 │   └── teste-smb.png
@@ -81,7 +79,7 @@ Estudo de medidas para reduzir riscos de ataques de força bruta, como:
 
 ## Evidências
 
-As capturas de tela das atividades serão organizadas na pasta `images/`.
+As capturas de tela das atividades serão organizadas na pasta `imagens`.
 
 ## Conclusão
 

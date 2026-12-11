@@ -12,7 +12,7 @@ O objetivo é compreender como funcionam as tentativas de autenticação em dife
 - Compreender ataques de força bruta.
 - Utilizar Kali Linux e Medusa.
 - Criar wordlists com usuários e senhas fictícios.
-- Estudar testes de autenticação em FTP, HTTP e SMB.
+- Estudar testes de autenticação em FTP, SMB.
 - Identificar riscos relacionados a senhas fracas.
 - Conhecer técnicas de mitigação.
 - Documentar atividades práticas de cibersegurança.
@@ -23,26 +23,6 @@ O objetivo é compreender como funcionam as tentativas de autenticação em dife
 - Oracle VirtualBox
 - Medusa
 - GitHub
-
-## Estrutura do projeto
-
-```text
-projeto-medusa/
-│
-├── README.md
-│
-├── wordlists/
-│   ├── users.txt
-│   └── pass.txt
-│
-├── imagens/
-│   ├── teste-web.png
-│   ├── teste-ftp.png
-│   └── teste-smb.png
-│
-└── documentacao/
-    └── mitigacoes.md
-```
 
 ## Atividades desenvolvidas
 
@@ -60,8 +40,6 @@ Criação de arquivos fictícios para simulação de combinações de usuários 
 ### 3. Testes de autenticação
 
 Estudo da ferramenta Medusa e dos mecanismos de autenticação dos serviços:
-
-- HTTP (Web)
 - FTP
 - SMB
 
@@ -76,10 +54,6 @@ Estudo de medidas para reduzir riscos de ataques de força bruta, como:
 - Limitação de tentativas de login.
 - Monitoramento de acessos suspeitos.
 - Bloqueio temporário de autenticação.
-
-## Evidências
-
-As capturas de tela das atividades serão organizadas na pasta `imagens`.
 
 ## Conclusão
 
